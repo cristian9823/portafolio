@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio | Cristian Ortiz Viides</title>
+  <meta name="description" content="Portafolio profesional de Cristian Ortiz Viides, Desarrollador Web Full Stack especializado en PHP y Laravel" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #020617;
+      --primary: #38bdf8;
+      --accent: #22d3ee;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #020617, #020617cc, #000);
+      animation: fadeIn 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 30px;
+      font-size: 2rem;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      border-radius: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: linear-gradient(135deg, #1e293b, #020617);
+      padding: 12px 16px;
+      border-radius: 14px;
+      margin: 8px;
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #020617, #020617aa);
+      padding: 30px;
+      border-radius: 20px;
+      margin-bottom: 40px;
+      box-shadow: 0 25px 40px rgba(0,0,0,.45);
+    }
+
+    ul { padding-left: 20px; }
+
+    .cta {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 26px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #020617;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Cristian Ortiz Viides</h1>
+    <p>Desarrollador Web Full Stack · PHP · Laravel · MySQL</p>
+  </div>
+</header>
+
+<section>
+  <h2>Sobre mí</h2>
+  <p>
+    Desarrollador Web Full Stack con formación técnica en Tecnologías de la Información.
+    Especializado en el desarrollo de aplicaciones web robustas y escalables utilizando
+    PHP y Laravel, con experiencia en sistemas de gestión empresarial y bases de datos MySQL.
+  </p>
+</section>
+
+<section>
+  <h2>Habilidades Técnicas</h2>
+  <div class="skills">
+    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span>
+    <span>Laravel</span><span>MySQL</span><span>Git & GitHub</span><span>APIs REST</span>
+  </div>
+</section>
+
+<section>
+  <h2>Proyecto Destacado</h2>
+  <div class="card">
+    <h3>Sistema de Gestión para Negocio Local</h3>
+    <p><strong>Tecnologías:</strong> Laravel, PHP, JavaScript, MySQL</p>
+    <ul>
+      <li>Sistema de inventario, ventas y facturación</li>
+      <li>Autenticación y control de acceso por roles</li>
+      <li>CRUD de productos, clientes y proveedores</li>
+      <li>Reportes en PDF</li>
+      <li>Respaldo de base de datos</li>
+    </ul>
+    <a class="cta"
+       href="https://github.com/cristian9823/sistema-gestion-laravel"
+       target="_blank">
+       Ver proyecto en GitHub
+    </a>
+  </div>
+</section>
+
+<section>
+  <h2>Certificaciones</h2>
+  <div class="card">
+    <ul>
+      <li>Seguridad y Salud en el Trabajo</li>
+      <li>Auditoría de Sistemas</li>
+      <li>Excel Avanzado</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Contacto</h2>
+  <p>Email: <strong>cristianvides71@gmail.com</strong></p>
+  <a class="cta" href="mailto:cristianvides71@gmail.com">Contáctame</a>
+  <p style="margin-top:20px;">
+    GitHub:
+    <a href="https://github.com/cristian9823" target="_blank">
+      github.com/cristian9823
+    </a>
+  </p>
+</section>
+
+<footer>
+  © 2025 · Cristian Ortiz Viides · Desarrollador Web
+</footer>
+
+</body>
+</html>
